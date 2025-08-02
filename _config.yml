@@ -1,36 +1,35 @@
 # SITE SETTINGS
-title: Petridish                        # Title in top navigation bar (navbar) and <head>
-author: Peter Desmet                    # Used for copyright statement in footer
-baseurl: "/petridish"                   # Only required if your site is in a directory e.g. https://username.github.io/sitename
-                                        # which has url: "https://username.github.io" (no slash) and baseurl: "/sitename" (leading slash)
-                                        # A baseurl affects internal links, see http://peterdesmet.com/petridish/markdown/#links
+title: "Deep Learning & Research . ai"         # Title in top navigation bar (navbar) and <head>
+author: creative-h                              # Used for copyright statement in footer
+baseurl: ""                                    # Empty because site is served at root of domain, e.g. https://creative-h.github.io
+url: "https://creative-h.github.io"            # Your site URL
 
 # SOCIAL PROFILES
 social:
-  email: name@example.com
-  bluesky: bluesky_username.bsky.social
-  mastodon: https://mastodon.social/@mastodon_username
-  twitter: twitter_username
-  linkedin: https://linkedin.com/company/project_name/
-  facebook: https://facebook.com/groups/group_id/
-  github: github_username               # Can also be a github_username/repository
-  disqus: disqus_sitename               # Enable Disqus comments from disqus_sitename.disqus.com
+  email: your.email@example.com                 # Your email
+  bluesky: bluesky_username.bsky.social         # Optional: your Bluesky handle
+  mastodon: https://mastodon.social/@username   # Optional: your Mastodon URL
+  twitter: your_twitter_handle                   # e.g., creative_h
+  linkedin: https://linkedin.com/in/yourprofile
+  facebook: https://facebook.com/yourpage       # Optional Facebook page or group
+  github: creative-h                             # Your GitHub username or repo (creative-h)
+  disqus: deepLearningAI                          # Disqus shortname if you want comments
 
 # THEME SETTINGS (ALL OPTIONAL)
-posts_on_home: 2                        # Show x number of latest posts on homepage, can be 0
-archive_permalink: /blog/               # Permalink of page using the archive.html layout, required when using post tags
-github_edit: true                       # Show an "edit this page" link in the footer, can also be name of branch (default: main)
+posts_on_home: 5                                # Show 5 latest posts on homepage, can be 0
+archive_permalink: /blog/                       # Permalink for archive page using archive.html layout
+github_edit: true                               # Show "edit this page" link in footer; defaults to main branch
 colors:
-  links: "#007bff"                      # Color for links: use a readable color that contrasts well with dark text
-  banner: "#007bff"                     # Background color for page banners: use color that contrasts well with white
-  footer: "#6c757d"                     # Background color for footer: use color that contrasts well with white
-font_serif: true                        # Font type for page content: serif (default) or slightly smaller sans-serif
-rounded_corners: true                   # Enable (default) rounded corners on boxes and buttons
-logo: /assets/theme/images/petri-dish_1f9eb.png # Logo in navbar, will be displayed with 30px height
+  links: "#007bff"                              # Link color (blue)
+  banner: "#007bff"                             # Banner background color (blue)
+  footer: "#6c757d"                             # Footer background color (gray)
+font_serif: true                                # Use serif font for page content
+rounded_corners: true                           # Enable rounded corners on boxes and buttons
+logo: /assets/theme/images/petri-dish_1f9eb.png  # Logo in navbar (ensure this path exists or update)
 
 # BUILD SETTINGS
 markdown: kramdown
-plugins:                                # If you build your site on gh-pages, only use these plugins: https://pages.github.com/versions/
+plugins:                                        # Only plugins supported by GitHub Pages
   - jekyll-feed
   - jekyll-sitemap
 exclude:
@@ -49,8 +48,8 @@ defaults:
   - scope:
       path: ""
     values:
-      layout: default                   # Use default.html layout by default for all files
+      layout: default                           # Use default.html layout for all files by default
   - scope:
       type: posts
     values:
-      permalink: "/blog/:year/:slug/"   # Use /blog/yyyy/{filename}/ as permalink for all posts
+      permalink: "/blog/:year/:slug/"          # Posts permalink pattern: /blog/yyyy/slug/
